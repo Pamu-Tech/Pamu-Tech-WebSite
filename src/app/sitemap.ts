@@ -20,7 +20,7 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = (site.url ?? "https://www.pamutech.dev").replace(/\/$/, "");
+  const base = (site.url ?? "https://www.pamutech.org").replace(/\/$/, "");
   return routes.map((route) => ({
     url: `${base}${route}`,
     changeFrequency: "monthly",

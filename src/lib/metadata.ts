@@ -10,7 +10,7 @@ export function createMetadata({
   description: string;
   path: string;
 }): Metadata {
-  const base = (site.url ?? "https://www.pamutech.dev").replace(/\/$/, "");
+  const base = (site.url ?? "https://www.pamutech.org").replace(/\/$/, "");
   const fullTitle = `${title} | ${site.name}`;
   const url = `${base}${path}`;
 

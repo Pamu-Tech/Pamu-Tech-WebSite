@@ -15,4 +15,4 @@
 - `next build`: Passed, exporting all 18 static routes to `out/`.
 
 ## 4. Remaining Limitations & Unmeasured Items
-- **Lighthouse & Core Web Vitals**: Not measured in a headless browser in this environment; run Lighthouse against `https://www.pamutech.dev` after deployment to record actual LCP, INP, CLS, and category scores.
+- **Lighthouse & Core Web Vitals**: Not measured in a headless browser in this environment; run Lighthouse against `https://www.pamutech.org` after deployment to record actual LCP, INP, CLS, and category scores.

@@ -4,7 +4,7 @@ import { site } from "@/config/site";
 export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
-  const base = (site.url ?? "https://www.pamutech.dev").replace(/\/$/, "");
+  const base = (site.url ?? "https://www.pamutech.org").replace(/\/$/, "");
   const isPreview = process.env.VERCEL_ENV === "preview" || process.env.NEXT_PUBLIC_VERCEL_ENV === "preview";
 
   return {
