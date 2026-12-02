@@ -1,5 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#000000"/>
-  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#EA701F" stroke-width="3"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="26" fill="#EA701F">PT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title">
+  <title id="title">Pamu Tech logo</title>
+  <rect x="86.5" y="87.5" width="1081" height="1078" rx="143" fill="#F16D18"/>
+  <rect x="112" y="113.5" width="1030" height="1026" rx="117" fill="#000"/>
+  <g fill="#F16D18">
+    <path d="M314.5 334H762C863 334 943.5 430 943.5 546C943.5 662 862 758.5 762 758.5H683.5V666H744C800 666 846.5 613 846.5 546C846.5 479 800 435.5 751 435.5H410.5V663.5H542.5V758.5H410.5V917.5H314.5Z"/>
+    <path d="M439 508.5H799V595H661.5V915.5H565.5V595H439Z"/>
+  </g>
 </svg>
