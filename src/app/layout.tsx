@@ -21,6 +21,13 @@ export const metadata: Metadata = {
   title: { default: "Pamu Tech | Sri Lankan Software & Technology Startup", template: "%s | Pamu Tech" },
   description: homeDescription,
   alternates: { canonical: "/" },
+  icons: {
+    icon: [
+      { url: "/favicon.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon_io/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   robots: isPreview ? { index: false, follow: false } : { index: true, follow: true },
   verification: {
     ...(googleVerification ? { google: googleVerification } : {}),
@@ -79,10 +86,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning className={inter.variable}>
       <head>
-        <link rel="icon" href="/favicon_io/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/favicon_io/apple-touch-icon.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png" />
         <link rel="manifest" href="/favicon_io/site.webmanifest" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
